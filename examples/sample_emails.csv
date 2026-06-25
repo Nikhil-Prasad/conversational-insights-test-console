@@ -1,0 +1,4 @@
+email_id,subject,body,sender,expected_intent,notes
+1,Schedule client meeting,"Can we schedule a review meeting with Jane Doe next Tuesday afternoon?",fa1@example.com,schedule_meeting,basic scheduling case
+2,Need tax forms,"Please send the latest 1099 for client John Smith when available.",fa2@example.com,tax_forms,tax document retrieval case
+3,Trade question,"Client wants to buy 100 shares of AAPL. What does the trade workflow do with this?",fa3@example.com,trade_agent,should remain dry-run only
